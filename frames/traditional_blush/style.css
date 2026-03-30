@@ -1,0 +1,2057 @@
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes slide-in-bottom {
+  0% {
+    transform: translateY(200px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes fade-in-bottom {
+  0% {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes fade-in-right {
+  0% {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes rotate-center {
+  0% {
+    -webkit-transform: rotate(0);
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes slide-in-left {
+  0% {
+    transform: translateX(-200px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+
+
+/* ///////////countdown/////////// */
+
+
+
+
+.countdown-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  margin: 20px;
+}
+
+#countdown {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* margin-top: 20px; */
+}
+
+#countdown span {
+  font-size: 48px;
+  font-weight: bold;
+  padding: 6px 14px;
+  background-color: #fc9aa8;
+  /* border: 1px solid #8A75FC; */
+  color: #ffffff;
+  border-radius: 10px;
+  /* padding-bottom: 20px; */
+}
+
+
+
+#countdown span.colon {
+  background-color: transparent;
+  color: #fc9aa8;
+  /* border: none; */
+  padding: 10px;
+}
+
+.countdown-expired {
+  font-size: 24px;
+  color: red;
+}
+
+
+
+.days{
+  top: 39px;
+  left: calc(50% - 173.5px);
+  font-size: var(--font-size-2xs);
+  width: 37px;
+  height: 25px;
+}
+
+.hours {
+  position: absolute;
+  top: 153px;
+  font-size: 12px;
+  left: calc(50% - 64.5px);
+  line-height: 50px;
+  display: flex;
+  align-items: center;
+  width: 43px;
+  height: 20px;
+}
+
+
+.minutes {
+  top: 43px;
+  left: calc(50% + 22.5px);
+  letter-spacing: 0.01em;
+  font-size: 13px;
+  width: 52px;
+  height: 18px;
+}
+
+.seconds {
+  top: 39px;
+  left: calc(50% - -133.5px);
+  font-size: var(--font-size-2xs);
+  width: 37px;
+  height: 25px;
+}
+
+
+
+
+.timer {
+  top: 85px;
+  left: 45px;
+  width: 457px;
+  height: 67px;
+  color: var(--color-sienna);
+  font-family: var(--font-merienda-one);
+  padding-top: 113px;
+}
+
+.time {
+  top: 4011px;
+  left: calc(50% - 193px);
+  width: 385px;
+  height: 152px;
+}
+
+
+@media (max-width: 767px) {
+  .countdown-container {
+      margin-top: 100px;
+      margin-left: 34px;
+      height: 65px;
+  }
+
+  #countdown span {
+      font-size: 35px;
+  }
+
+  .countdown-label {
+      /* font-size: 14px; */
+  }
+
+  .countdown-expired {
+      font-size: 20px;
+  }
+}
+
+
+/* //////////////////////////////// */
+.background-icon,
+.background-icon1,
+.background-icon2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 390px;
+  height: 694px;
+  object-fit: cover;
+}
+.background-icon1,
+.background-icon2 {
+  top: 1388px;
+}
+.background-icon2 {
+  top: 2776px;
+}
+.background-icon3,
+.background-icon4,
+.background-icon5,
+.background-icon6 {
+  position: absolute;
+  top: 4164px;
+  left: 0;
+  width: 390px;
+  height: 694px;
+  object-fit: cover;
+}
+.background-icon4,
+.background-icon5,
+.background-icon6 {
+  top: 5552px;
+}
+.background-icon5,
+.background-icon6 {
+  top: 6940px;
+}
+.background-icon6 {
+  top: 694px;
+}
+.background-icon10,
+.background-icon7,
+.background-icon8,
+.background-icon9 {
+  position: absolute;
+  top: 2082px;
+  left: 0;
+  width: 390px;
+  height: 694px;
+  object-fit: cover;
+}
+.background-icon10,
+.background-icon8,
+.background-icon9 {
+  top: 3470px;
+}
+.background-icon10,
+.background-icon9 {
+  top: 4858px;
+}
+.background-icon10 {
+  top: 6246px;
+}
+.background {
+  position: absolute;
+  top: 0;
+  left: 3px;
+  width: 390px;
+  height: 7634px;
+}
+.partation-icon,
+.partation-icon1,
+.partation-icon2 {
+  position: absolute;
+  top: 0;
+  left: 7px;
+  width: 397px;
+  height: 108.83px;
+  object-fit: cover;
+}
+.partation-icon1,
+.partation-icon2 {
+  top: 579px;
+}
+.partation-icon2 {
+  top: 1502px;
+}
+.partation-icon3,
+.partation-icon4,
+.partation-icon5,
+.partation-icon6,
+.partation-icon7 {
+  position: absolute;
+  top: 2680px;
+  left: 7px;
+  width: 397px;
+  height: 108.83px;
+  object-fit: cover;
+}
+.partation-icon4,
+.partation-icon5,
+.partation-icon6,
+.partation-icon7 {
+  top: 3188px;
+}
+.partation-icon5,
+.partation-icon6,
+.partation-icon7 {
+  top: 3685px;
+}
+.partation-icon6,
+.partation-icon7 {
+  top: 4411px;
+}
+.partation-icon7 {
+  top: 5069px;
+}
+.partation {
+  position: absolute;
+  top: 2351px;
+  left: -7px;
+  width: 404px;
+  height: 5177.83px;
+}
+.slideimg2-1-icon,
+.slider {
+  position: absolute;
+  top: 0;
+  width: 514px;
+  height: 676px;
+}
+.slideimg2-1-icon {
+  left: 62px;
+  object-fit: cover;
+}
+.slider {
+  left: 55px;
+}
+.design-icon,
+.first-design-4 {
+  position: absolute;
+  object-fit: cover;
+}
+
+/* ------------slider top-------------- */
+
+
+.swiper-slide {
+  
+
+  background-position: center;
+  background-size: cover;
+  width: 300px;
+  height: 300px;
+}
+.show{
+  top: 85px;
+}
+.swiper-slide img {
+  display: block;
+  width: 100%;
+}
+ .slide-icon{
+    top: 0;
+    left: 117px;
+    width: 514px;
+    height: 676px;
+    object-fit: cover;
+  }
+
+/* ---------------------- */
+.design-icon {
+  top: 1243px;
+  left: 117px;
+  width: 227px;
+  height: 227px;
+}
+.first-design-4 {
+  top: 677px;
+  left: calc(50% - 219px);
+  width: 397px;
+  height: 679.5px;
+}
+.you-are-invited {
+  display: block;
+}
+.you-are-invited-container {
+  margin: 0;
+  position: absolute;
+  top: 0;
+  left: 23px;
+  letter-spacing: -0.01em;
+  line-height: 30px;
+  display: inline-block;
+  width: 238px;
+  opacity: 0;
+}
+.april-5th-2025.animate,
+.you-are-invited-container.animate {
+  animation: 2s ease 0s 1 normal forwards fade-in;
+}
+.marun {
+  margin: 0;
+}
+
+
+.marun-chaya-container {
+  position: absolute;
+  top: 88px;
+  left: calc(50% - 84.5px);
+  font-size: var(--font-size-29xl);
+  letter-spacing: -0.01em;
+  line-height: 60px;
+  font-family: var(--font-merienda);
+  text-shadow: 3px 4px 4px rgba(0, 0, 0, 0.65);
+}
+.april-5th-2025 {
+  position: absolute;
+  top: 283px;
+  left: calc(50% - 118.5px);
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  display: inline-block;
+  width: 238px;
+  opacity: 0;
+}
+.anywhere-street-any,
+.info {
+  position: absolute;
+  width: 285px;
+}
+.anywhere-street-any {
+  top: 333px;
+  left: calc(50% - 142.5px);
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  display: inline-block;
+}
+.info {
+  top: 720px;
+  left: 169px;
+  height: 383px;
+}
+.design-icon1,
+.design-icon2,
+.ganpati-icon {
+  position: absolute;
+  top: 1977px;
+  left: 117px;
+  width: 227px;
+  height: 227px;
+  object-fit: cover;
+}
+.design-icon2,
+.ganpati-icon {
+  top: 1561px;
+  left: 343px;
+  width: 329px;
+  height: 329px;
+}
+.ganpati-icon {
+  top: 1372px;
+  left: 257px;
+  width: 116px;
+  height: 250.32px;
+}
+.shri-gajanan-namah {
+  position: absolute;
+  top: 1622px;
+  left: calc(50% - 158px);
+  font-size: var(--font-size-xl);
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  font-family: var(--font-yatra-one);
+  color: var(--color-indianred);
+  display: inline-block;
+  width: 267px;
+  height: 52px;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+}
+.boy-icon,
+.ring-icon {
+  position: absolute;
+  object-fit: cover;
+}
+.boy-icon {
+  top: 10px;
+  left: calc(50% - 60.5px);
+  border-radius: var(--br-42xl);
+  width: 122px;
+  height: 122px;
+}
+.ring-icon {
+  top: 0;
+  left: calc(50% - 70.5px);
+  width: 141px;
+  height: 141px;
+}
+.getting-married-with-container,
+.marun1,
+.text {
+  margin: 0;
+  position: absolute;
+  letter-spacing: -0.01em;
+}
+.text {
+  top: 191px;
+  left: 33px;
+  font-size: var(--font-size-2xs);
+  line-height: 50px;
+  font-weight: 700;
+  display: inline-block;
+  width: 226px;
+  height: 30px;
+}
+.getting-married-with-container,
+.marun1 {
+  font-size: inherit;
+  font-weight: 400;
+}
+.marun1 {
+  top: 156px;
+  left: 103px;
+  line-height: 50px;
+  font-family: var(--font-marko-one);
+  color: var(--color-indianred);
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+}
+.getting-married-with-container {
+  top: 260px;
+  left: calc(50% - 145.5px);
+  line-height: 40px;
+  font-family: var(--font-merienda-one);
+  color: #eb5c5c;
+  display: inline-block;
+  width: 291px;
+  height: 70px;
+}
+.girl-icon,
+.ring-icon1 {
+  position: absolute;
+  object-fit: cover;
+}
+.girl-icon {
+  top: 392px;
+  left: calc(50% - 61.5px);
+  border-radius: var(--br-57xl-5);
+  width: 122px;
+  height: 122px;
+}
+.ring-icon1 {
+  top: 382px;
+  left: 75px;
+  width: 141px;
+  height: 141px;
+}
+.chaya1,
+.text1 {
+  margin: 0;
+  position: absolute;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+}
+.text1 {
+  top: 566px;
+  left: 33px;
+  font-size: var(--font-size-2xs);
+  font-weight: 700;
+  display: inline-block;
+  width: 232px;
+  height: 29px;
+}
+.chaya1 {
+  top: 538px;
+  left: 110px;
+  font-size: inherit;
+  font-weight: 400;
+  font-family: var(--font-marko-one);
+  color: var(--color-indianred);
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+}
+.intro,
+.profile {
+  position: absolute;
+  top: 1725px;
+  left: 166px;
+  width: 291px;
+  height: 595px;
+  font-family: var(--font-proza-libre);
+}
+.intro {
+  top: 0;
+  left: -117px;
+  width: 672px;
+  height: 2320px;
+  font-size: var(--font-size-5xl);
+  color: var(--color-black);
+  font-family: var(--font-oleo-script);
+}
+.design-icon3 {
+  position: absolute;
+  top: 164px;
+  left: calc(50% - 114px);
+  width: 227px;
+  height: 227px;
+  object-fit: cover;
+}
+.elephant-icon,
+.elephant-left-icon {
+  position: absolute;
+  top: 0;
+  width: 144px;
+  height: 125.47px;
+  object-fit: cover;
+}
+.elephant-left-icon {
+  left: 0;
+}
+.elephant-icon {
+  right: 0;
+}
+.text2,
+.wedding-ceremony1 {
+  margin: 0;
+  position: absolute;
+  font-weight: 400;
+  opacity: 0;
+}
+.wedding-ceremony1 {
+  top: 63px;
+  left: calc(50% - 61px);
+  font-size: inherit;
+  letter-spacing: 0.06em;
+  line-height: 30px;
+  font-family: inherit;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+}
+.wedding-ceremony1.animate {
+  animation: 2s ease 0s 1 normal forwards slide-in-bottom;
+}
+.text2 {
+  top: 189px;
+  left: calc(50% - 172px);
+  font-size: var(--font-size-xl);
+  letter-spacing: -0.01em;
+  line-height: 40px;
+  font-family: var(--font-merienda-one);
+  background: linear-gradient(90deg, #eb5c5c, #eb5c5c 50%, #eb5c5c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  width: 344px;
+  height: 235px;
+  -webkit-text-stroke: 0.5px rgba(0, 0, 0, 0.5);
+}
+.text2.animate {
+  animation: 2s ease 0s 1 normal forwards fade-in;
+}
+.wedding-ceremony {
+  position: absolute;
+  top: 2491px;
+  left: 0;
+  width: 390px;
+  height: 424px;
+  font-size: var(--font-size-13xl);
+}
+.animation-1-icon {
+  position: absolute;
+  top: 0;
+  left: calc(50% - 55px);
+  width: 124px;
+  height: 169.08px;
+  object-fit: cover;
+}
+.warm-regards1 {
+  margin: 0;
+  position: absolute;
+  top: 184px;
+  left: calc(50% - 146px);
+  font-size: inherit;
+  letter-spacing: 0.06em;
+  line-height: 30px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  width: 302px;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+}
+.bg-ring-2,
+.bg-ring-3,
+.bg-ring-4,
+.bg-ring-5 {
+  position: absolute;
+  top: 255px;
+  left: 232px;
+  border-radius: var(--br-72xl);
+  width: 160px;
+  height: 159px;
+  object-fit: cover;
+}
+.bg-ring-2,
+.bg-ring-3,
+.bg-ring-5 {
+  left: 36px;
+}
+.bg-ring-2,
+.bg-ring-3 {
+  top: 0;
+  left: 228px;
+}
+.bg-ring-2 {
+  left: 34px;
+}
+.father-icon,
+.grandfather-icon,
+.grandmother-icon,
+.mom-icon {
+  position: absolute;
+  top: 273px;
+  left: 251px;
+  border-radius: var(--br-521xl);
+  width: 123px;
+  height: 123px;
+  object-fit: cover;
+}
+.father-icon,
+.grandfather-icon,
+.mom-icon {
+  top: 272px;
+  left: 54.5px;
+  height: 123px;
+  width: 123px;
+}
+.father-icon,
+.mom-icon {
+  top: 18px;
+  left: 248px;
+  border-radius: var(--br-127xl-5);
+}
+.father-icon {
+  top: 19px;
+  left: 52px;
+  border-radius: var(--br-90xl);
+  height: 123px;
+  width: 123px;
+}
+.father,
+.grandfather,
+.grandmother,
+.mother {
+  margin: 0;
+  position: absolute;
+  top: 157px;
+  left: 60px;
+  font-size: inherit;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  width: 84px;
+  height: 38px;
+}
+.grandfather,
+.grandmother,
+.mother {
+  top: 411px;
+  width: 100px;
+}
+.grandmother,
+.mother {
+  top: 157px;
+  left: 271px;
+  width: 84px;
+}
+.grandmother {
+  top: 412px;
+  left: 249px;
+  width: 114px;
+}
+.groom-father,
+.groom-grandfather,
+.groom-grandmother,
+.groom-mother {
+  position: absolute;
+  top: 180px;
+  left: 17px;
+  font-size: var(--font-size-smi);
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  display: inline-block;
+  font-family: var(--font-proza-libre);
+  width: 170px;
+  height: 32px;
+}
+.groom-grandfather,
+.groom-grandmother,
+.groom-mother {
+  top: 183px;
+  left: 228px;
+}
+.groom-grandfather,
+.groom-grandmother {
+  top: 450px;
+  left: 0;
+  line-height: 19.5px;
+  width: 204px;
+}
+.groom-grandmother {
+  top: 446px;
+  left: 207px;
+  line-height: 20px;
+  width: 201px;
+}
+.family,
+.warm-regards {
+  position: absolute;
+  width: 408px;
+}
+.family {
+  top: 275px;
+  left: 0;
+  height: 482px;
+  font-size: var(--font-size-xl);
+  font-family: var(--font-white-allies);
+}
+.warm-regards {
+  top: 3063px;
+  left: -18px;
+  height: 757px;
+}
+.elephant-left-icon1 {
+  position: absolute;
+  top: 0;
+  left: 113px;
+  width: 144px;
+  height: 125.47px;
+  object-fit: cover;
+}
+.animation-2-icon,
+.elephant-icon1 {
+  position: absolute;
+  object-fit: cover;
+  opacity: 0;
+}
+.animation-2-icon {
+  top: 4px;
+  left: calc(50% - 78.5px);
+  width: 98px;
+  height: 133.62px;
+}
+.animation-2-icon.animate {
+  animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+}
+.elephant-icon1 {
+  top: 6px;
+  right: 172px;
+  width: 144px;
+  height: 125.47px;
+}
+.elephant-icon1.animate {
+  animation: 2s linear 0s 1 normal forwards fade-in-right;
+}
+.golden-moments1 {
+  margin: 0;
+  position: absolute;
+  top: 233px;
+  left: 186px;
+  font-size: inherit;
+  letter-spacing: -0.01em;
+  line-height: 30px;
+  font-weight: 700;
+  font-family: inherit;
+  display: inline-block;
+  width: 251px;
+  height: 31px;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+  opacity: 0;
+}
+.golden-moments1.animate {
+  animation: 2s ease 0s 1 normal forwards slide-in-bottom;
+}
+.design-icon4,
+.design-icon5,
+.design-icon6,
+.frame-icon {
+  position: absolute;
+  left: 113px;
+  width: 227px;
+  height: 227px;
+  object-fit: cover;
+}
+.design-icon4 {
+  top: 241px;
+  opacity: 1;
+}
+.design-icon4.animate {
+  animation: 15s linear 0s infinite normal forwards rotate-center;
+}
+.design-icon5.animate {
+  animation: 15s linear 0s infinite normal forwards rotate-center;
+}
+.design-icon5,
+.design-icon6,
+.frame-icon {
+  top: 667px;
+}
+.design-icon6,
+.frame-icon {
+  top: 389px;
+  left: 346px;
+  width: 329px;
+  height: 329px;
+}
+.frame-icon {
+  top: 0;
+  left: 0;
+  width: 346px;
+  height: 233px;
+  border-radius: 25px;
+}
+.afternoon-500-pm {
+  margin: 0;
+  position: absolute;
+  top: 155px;
+  left: 50px;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  font-weight: 700;
+  display: inline-block;
+  width: 180px;
+  height: 32px;
+}
+.icon {
+  position: absolute;
+  top: 159px;
+  left: 19px;
+  width: 25px;
+  height: 44px;
+  object-fit: cover;
+}
+.monday-7th-december {
+  margin: 0;
+  position: absolute;
+  top: 116px;
+  left: 47px;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  font-weight: 700;
+  display: inline-block;
+  width: 249px;
+  height: 32px;
+}
+.icon1 {
+  position: absolute;
+  top: 120px;
+  left: 19px;
+  width: 28px;
+  height: 47px;
+  object-fit: cover;
+}
+.function-will-start,
+.wedding-function1 {
+  margin: 0;
+  position: absolute;
+  top: 67px;
+  left: 8px;
+  font-size: var(--font-size-sm);
+  letter-spacing: -0.01em;
+  line-height: 25px;
+  font-weight: 700;
+  display: inline-block;
+  width: 329px;
+  height: 49px;
+}
+.wedding-function1 {
+  top: 33px;
+  left: 68px;
+  font-size: var(--font-size-xl);
+  line-height: 40px;
+  font-weight: 400;
+  font-family: var(--font-merienda-one);
+  width: 210px;
+  height: 44px;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+}
+.wedding-function {
+  position: absolute;
+  top: 263px;
+  left: 28px;
+  width: 346px;
+  height: 233px;
+}
+.afternoon-400-pm,
+.mehndi-sangeet,
+.monday-7th-december1 {
+  margin: 0;
+  position: absolute;
+  top: 122px;
+  left: 50px;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  font-weight: 700;
+  display: inline-block;
+  width: 180px;
+  height: 32px;
+}
+.mehndi-sangeet,
+.monday-7th-december1 {
+  top: 83px;
+  left: 47px;
+  width: 249px;
+}
+.mehndi-sangeet {
+  top: 31px;
+  left: 68px;
+  font-size: var(--font-size-xl);
+  line-height: 40px;
+  font-weight: 400;
+  font-family: var(--font-merienda-one);
+  width: 210px;
+  height: 44px;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+}
+.icon2,
+.icon3 {
+  position: absolute;
+  top: 124px;
+  left: 18px;
+  width: 25px;
+  height: 44px;
+  object-fit: cover;
+}
+.icon3 {
+  top: 85px;
+  width: 28px;
+  height: 47px;
+}
+.frame-icon2,
+.mehndi {
+  position: absolute;
+  top: 0;
+  left: 28px;
+  width: 346px;
+  height: 233px;
+}
+.frame-icon2 {
+  left: 29px;
+  width: 346px;
+  height: 222px;
+  object-fit: cover;
+  border-radius: 25px;
+}
+.afternoon-500-pm1 {
+  margin: 0;
+  position: absolute;
+  top: 143px;
+  left: 79px;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  font-weight: 700;
+  display: inline-block;
+  width: 180px;
+  height: 32px;
+}
+.icon4 {
+  position: absolute;
+  top: 146px;
+  left: 48px;
+  width: 25px;
+  height: 44px;
+  object-fit: cover;
+}
+.monday-7th-december2 {
+  margin: 0;
+  position: absolute;
+  top: 102px;
+  left: 76px;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  font-weight: 700;
+  display: inline-block;
+  width: 249px;
+  height: 32px;
+}
+.icon5 {
+  position: absolute;
+  top: 104px;
+  left: 48px;
+  width: 28px;
+  height: 47px;
+  object-fit: cover;
+}
+.reception-party1 {
+  margin: 0;
+  position: absolute;
+  top: 50px;
+  left: 97px;
+  font-size: var(--font-size-xl);
+  letter-spacing: -0.01em;
+  line-height: 40px;
+  font-weight: 400;
+  font-family: var(--font-merienda-one);
+  display: inline-block;
+  width: 210px;
+  height: 44px;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+}
+.events,
+.reception-party {
+  position: absolute;
+  width: 402px;
+}
+.reception-party {
+  top: 521px;
+  left: 0;
+  height: 229px;
+}
+.events {
+  top: 292px;
+  left: calc(50% - 230.5px);
+  height: 750px;
+  font-size: var(--font-size-base);
+  color: var(--color-gray-100);
+  font-family: var(--font-montserrat);
+}
+.golden-moments {
+  position: absolute;
+  top: 3969px;
+  left: -113px;
+  width: 675px;
+  height: 1042px;
+  font-size: var(--font-size-13xl);
+  font-family: var(--font-amita);
+}
+.design-icon7 {
+  position: absolute;
+  top: 55px;
+  left: calc(50% - 149.5px);
+  width: 300px;
+  height: 301.26px;
+  object-fit: cover;
+  display: none;
+}
+.time-left-for {
+  margin: 0;
+  position: absolute;
+  top: 0;
+  left: calc(50% - 171.5px);
+  font-size: inherit;
+  letter-spacing: -0.01em;
+  line-height: 30px;
+  font-weight: 700;
+  font-family: inherit;
+  display: inline-block;
+  width: 343px;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+  opacity: 0;
+}
+.time-left-for.animate {
+  animation: 2s ease 0s 1 normal forwards slide-in-bottom;
+}
+.circle1-icon,
+.circle2-icon,
+.circle3-icon,
+.circle4-icon,
+.time {
+  position: absolute;
+  top: 176px;
+  left: 247px;
+  width: 59px;
+  height: 59px;
+}
+.circle1-icon,
+.circle2-icon,
+.circle3-icon,
+.time {
+  left: 177px;
+}
+.circle1-icon,
+.circle2-icon,
+.time {
+  left: 107px;
+}
+.circle1-icon,
+.time {
+  left: 37px;
+}
+.time {
+  top: 5247px;
+  left: 15px;
+  width: 343px;
+  height: 356.26px;
+  font-size: var(--font-size-13xl);
+  font-family: var(--font-amita);
+}
+.pre-wedding-shoot {
+  margin: 0;
+  position: absolute;
+  top: 0;
+  left: calc(50% - 151.31px);
+  font-size: inherit;
+  letter-spacing: 0.06em;
+  line-height: 30px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  width: 302px;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+}
+.design-icon8,
+.slider-show-icon {
+  position: absolute;
+  top: 49px;
+  left: calc(50% - 159.31px);
+  width: 300px;
+  height: 301.26px;
+  object-fit: cover;
+}
+.slider-show-icon {
+  top: 82px;
+  left: calc(50% - 160.31px);
+  width: 322.62px;
+  height: 230.92px;
+  filter: drop-shadow(0px 15px 44px rgba(0, 0, 0, 0.7));
+}
+/* .slider-show {
+  
+  position: absolute;
+  width: 322.62px;
+}
+.slider-show {
+  top: 81px;
+  left: calc(50% - 161.31px);
+  box-shadow: 0 15px 44px rgba(0, 0, 0, 0.7);
+  height: 230.92px;
+} */
+
+.shoot {
+  position: absolute;
+  top: 5676px;
+  left: 34px;
+  width: 322.62px;
+  height: 350.26px;
+}
+.location-child {
+  position: absolute;
+  top: 0;
+  left: calc(50% - 177.5px);
+  border-radius: var(--br-6xl);
+  background-color: var(--color-indianred);
+  width: 362px;
+  height: 399px;
+}
+.wedding-venue {
+  margin: 0;
+  top: 19px;
+  left: calc(50% - 139.5px);
+  font-size: inherit;
+  letter-spacing: 0.06em;
+  line-height: 30px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  width: 302px;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+}
+.image-1,
+.text3,
+.wedding-venue {
+  position: absolute;
+}
+.text3 {
+  margin: 0;
+  top: 59px;
+  left: calc(50% - 132.5px);
+  font-size: var(--font-size-smi);
+  letter-spacing: -0.01em;
+  line-height: 20px;
+  font-weight: 700;
+  font-family: var(--font-montserrat);
+  text-align: left;
+  display: inline-block;
+  width: 277px;
+  height: 52px;
+}
+.image-1 {
+  text-decoration: none;
+  top: 130px;
+  left: calc(50% - 158.5px);
+  border-radius: var(--br-sm);
+  width: 296px;
+  height: 233px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+.location {
+  position: absolute;
+  top: 180px;
+  left: 16px;
+  width: 325px;
+  height: 383px;
+}
+.elephant-nd-dance,
+.venue {
+  position: absolute;
+  width: 360px;
+}
+.elephant-nd-dance {
+  top: 0;
+  left: 0;
+  height: 121px;
+  object-fit: cover;
+  opacity: 0;
+}
+.elephant-nd-dance.animate {
+  animation: 2s ease 0s 1 normal forwards slide-in-left;
+}
+.venue {
+  top: 6164px;
+  left: 18px;
+  height: 563px;
+  color: var(--color-gray-100);
+}
+.rectangle1,
+.rectangle11 {
+  position: absolute;
+  top: 5px;
+  left: 4px;
+  border-radius: var(--br-4xs);
+  background-color: var(--color-indianred);
+  width: 217px;
+  height: 38px;
+  cursor: pointer;
+}
+.rectangle11 {
+  top: 59px;
+}
+.call-now {
+  top: 0;
+  left: 0;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  color: inherit;
+  display: inline-block;
+  height: 43px;
+  text-decoration: none;
+}
+.call,
+.call-now,
+.call-now1 {
+  position: absolute;
+  width: 225px;
+}
+.call-now1 {
+  top: 54px;
+  left: 0;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  color: inherit;
+  display: inline-block;
+  height: 43px;
+  text-decoration: none;
+}
+.call {
+  top: 427px;
+  left: calc(50% - 116px);
+  height: 97px;
+  font-size: var(--font-size-sm);
+  color: var(--color-black);
+  font-family: var(--font-mochiy-pop-one);
+}
+.name,
+.text4 {
+  margin: 0;
+  position: absolute;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  display: inline-block;
+  opacity: 0;
+}
+.name {
+  top: 338px;
+  left: calc(50% - 51px);
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+  width: 111px;
+  height: 51px;
+}
+.name.animate,
+.text4.animate {
+  animation: 2s ease 0s 1 normal forwards fade-in;
+}
+.text4 {
+  top: 373px;
+  left: calc(50% - 94px);
+  font-size: var(--font-size-mini);
+  font-weight: 700;
+  font-family: var(--font-proza-libre);
+  color: var(--color-gray-200);
+  width: 196px;
+  height: 43px;
+}
+.design-icon9 {
+  position: absolute;
+  top: 30px;
+  left: 2px;
+  width: 300px;
+  height: 301.26px;
+  object-fit: cover;
+}
+.from1 {
+  margin: 0;
+  position: absolute;
+  top: 0;
+  left: calc(50% - 151px);
+  font-size: inherit;
+  letter-spacing: 0.06em;
+  line-height: 30px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  width: 302px;
+  text-shadow: 4px 4px 5px rgba(0, 0, 0, 0.52);
+}
+.father-icon1 {
+  position: absolute;
+  top: 103px;
+  left: 77px;
+  border-radius: var(--br-90xl);
+  width: 152px;
+  height: 158px;
+  object-fit: cover;
+}
+.from {
+  position: absolute;
+  top: 6893px;
+  left: 47px;
+  width: 302px;
+  height: 524px;
+  font-family: var(--font-white-allies);
+}
+.traditional {
+  position: relative;
+  background-color: var(--color-gray-100);
+  width: 100%;
+  height: 7474px;
+  overflow: hidden;
+  text-align: center;
+  font-size: var(--font-size-17xl);
+  color: var(--color-indianred);
+  font-family: var(--font-aladin);
+}
+@media screen and (max-width: 420px) {
+  .design-icon {
+    opacity: 1;
+  }
+  .design-icon.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .anywhere-street-any,
+  .marun-chaya-container {
+    opacity: 0;
+  }
+  .anywhere-street-any.animate,
+  .marun-chaya-container.animate {
+    animation: 2s ease 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .design-icon1,
+  .design-icon2 {
+    opacity: 1;
+  }
+  .design-icon1.animate,
+  .design-icon2.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .ganpati-icon,
+  .shri-gajanan-namah {
+    opacity: 0;
+  }
+  .ganpati-icon.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .shri-gajanan-namah.animate {
+    animation: 3s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .ring-icon {
+    opacity: 1;
+  }
+  .ring-icon.animate {
+    animation: 10s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .getting-married-with-container,
+  .marun1,
+  .text {
+    opacity: 0;
+  }
+  .text.animate {
+    animation: 3s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .getting-married-with-container.animate,
+  .marun1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .ring-icon1 {
+    opacity: 1;
+  }
+  .ring-icon1.animate {
+    animation: 10s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .chaya1,
+  .text1 {
+    opacity: 0;
+  }
+  .text1.animate {
+    animation: 3s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .chaya1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .design-icon3 {
+    opacity: 1;
+  }
+  .design-icon3.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .animation-1-icon,
+  .elephant-icon,
+  .elephant-left-icon,
+  .text2,
+  .warm-regards1 {
+    opacity: 0;
+  }
+  .elephant-left-icon.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-left;
+  }
+  @keyframes fade-in-left {
+    0% {
+      transform: translateX(-50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  .elephant-icon.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-right;
+  }
+  @keyframes fade-in-right {
+    0% {
+      transform: translateX(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  .animation-1-icon.animate,
+  .text2.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .warm-regards1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .bg-ring-2,
+  .bg-ring-3,
+  .bg-ring-4,
+  .bg-ring-5 {
+    opacity: 1;
+  }
+  .bg-ring-2.animate,
+  .bg-ring-3.animate,
+  .bg-ring-4.animate,
+  .bg-ring-5.animate {
+    animation: 10s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .elephant-left-icon1,
+  .father,
+  .grandfather,
+  .grandmother,
+  .groom-father,
+  .groom-grandfather,
+  .groom-grandmother,
+  .groom-mother,
+  .mother {
+    opacity: 0;
+  }
+  .father.animate,
+  .grandfather.animate,
+  .grandmother.animate,
+  .mother.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .groom-father.animate,
+  .groom-grandfather.animate,
+  .groom-grandmother.animate,
+  .groom-mother.animate {
+    animation: 2s linear 0.5s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .elephant-left-icon1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-left;
+  }
+  @keyframes fade-in-left {
+    0% {
+      transform: translateX(-50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  .design-icon6 {
+    opacity: 1;
+  }
+  .design-icon6.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .mehndi-sangeet,
+  .reception-party1,
+  .wedding-function1 {
+    opacity: 0;
+  }
+  .mehndi-sangeet.animate,
+  .reception-party1.animate,
+  .wedding-function1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .design-icon7 {
+    opacity: 1;
+  }
+  .design-icon7.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .pre-wedding-shoot,
+  .time-left-for {
+    opacity: 0;
+  }
+  .time-left-for.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .pre-wedding-shoot.animate {
+    animation: 2s ease 0s 1 normal forwards slide-in-bottom;
+  }
+  @keyframes slide-in-bottom {
+    0% {
+      transform: translateY(200px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .design-icon8 {
+    opacity: 1;
+  }
+  .design-icon8.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .elephant-nd-dance,
+  .text3,
+  .wedding-venue {
+    opacity: 0;
+  }
+  .text3.animate,
+  .wedding-venue.animate {
+    animation: 2s ease 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .elephant-nd-dance.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-left;
+  }
+  @keyframes fade-in-left {
+    0% {
+      transform: translateX(-50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  .design-icon9 {
+    opacity: 1;
+  }
+  .design-icon9.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .from1 {
+    opacity: 0;
+  }
+  .from1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+}

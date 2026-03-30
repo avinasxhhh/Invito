@@ -1,0 +1,1617 @@
+.background-icon,
+.frame-1-icon,
+.ganpati-icon {
+  position: absolute;
+  top: 681px;
+  left: 0;
+  width: 396px;
+  height: 5021.7px;
+  object-fit: cover;
+}
+.background {
+
+  position: absolute;
+  width: 396px;
+  height: 5021.7px;
+  left: -1px;
+  top: 681px;
+}  
+
+.frame-1-icon,
+.ganpati-icon {
+  position: absolute;
+  top: 482px;
+  left: 62px;
+  width: 390px;
+  height: 391px;
+  object-fit: cover;
+}
+
+
+       
+/* ///////////countdown/////////// */
+
+
+
+
+.countdown-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  margin: 20px;
+}
+
+#countdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+#countdown span {
+  font-size: 48px;
+  font-weight: bold;
+  padding: 14px 14px;
+  background-color: #BC932A;
+  /* border: 1px solid #8A75FC; */
+  /* color: #8a75fc; */
+  border-radius: 50%;
+  margin: 0 px;
+}
+
+#countdown span.colon {
+  background-color: transparent;
+  border: none;
+  padding: 10px;
+}
+
+.countdown-label {
+  font-size: 18px;
+  /* color: #8a75fc; */
+}
+
+.countdown-expired {
+  font-size: 24px;
+  color: red;
+}
+
+@media (max-width: 767px) {
+  .countdown-container {
+    margin-top: 79px;
+    margin-left: -12px;
+    height: 65px;
+  }
+
+  #countdown span {
+    font-size: 22px;
+    font-size: 35px;
+    padding: 10px;
+  }
+
+  .countdown-label {
+    font-size: 14px;
+  }
+
+  .countdown-expired {
+    font-size: 20px;
+  }
+}
+
+/* //////////////////////////////// */
+/* ------------slider top-------------- */
+
+.swiper-slide {
+  
+
+  background-position: center;
+  background-size: cover;
+  width: 300px;
+  height: 300px;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+}
+ .slideimg2-1-icon {
+    top: 0;
+    left: 117px;
+    width: 514px;
+    height: 676px;
+    object-fit: cover;
+  }
+
+/* ---------------------- */
+.ganpati-icon {
+  top: 906px;
+  left: 200px;
+  width: 114px;
+  height: 136px;
+}
+.shri-gajanan-namah {
+  margin: 0;
+  position: absolute;
+  top: 1042px;
+  left: 125px;
+  font-size: inherit;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  width: 267px;
+  height: 52px;
+}
+.boy-icon,
+.ring-icon {
+  position: absolute;
+  object-fit: cover;
+}
+.boy-icon {
+  top: 18px;
+  left: calc(50% - 58.5px);
+  border-radius: 275px;
+  width: 117px;
+  height: 117px;
+}
+.ring-icon {
+  top: 0;
+  left: calc(50% - 71.5px);
+  width: 143px;
+  height: 143px;
+}
+.marun {
+  top: 143px;
+  left: calc(50% - 41.5px);
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+}
+.chaya,
+.lorem-ipsum-dolor,
+.lorem-ipsum-dolor1,
+.marun {
+  margin: 0;
+  position: absolute;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+}
+.chaya {
+  top: 480px;
+  left: calc(50% - 39.5px);
+  font-size: inherit;
+  font-weight: 400;
+  font-family: inherit;
+}
+.lorem-ipsum-dolor,
+.lorem-ipsum-dolor1 {
+  top: 176px;
+  left: calc(50% - 111.5px);
+  font-size: var(--font-size-2xs);
+  font-weight: 700;
+  font-family: var(--font-montserrat);
+}
+.lorem-ipsum-dolor1 {
+  top: 524px;
+  left: calc(50% - 113.5px);
+}
+.getting-married {
+  margin: 0;
+}
+.getting-married-with-container {
+  margin: 0;
+  position: absolute;
+  top: 226px;
+  left: calc(50% - 145.5px);
+  font-size: inherit;
+  letter-spacing: -0.01em;
+  line-height: 40px;
+  font-weight: 400;
+  font-family: var(--font-merienda-one);
+  display: inline-block;
+  width: 291px;
+  height: 70px;
+}
+.girl-icon,
+.ring-icon1 {
+  position: absolute;
+  object-fit: cover;
+}
+.girl-icon {
+  top: 348px;
+  left: 90px;
+  border-radius: 83.5px;
+  width: 117px;
+  height: 116.15px;
+}
+.ring-icon1 {
+  top: 329px;
+  left: calc(50% - 68.5px);
+  width: 143px;
+  height: 143px;
+}
+.profile {
+  position: absolute;
+  top: 1109px;
+  left: calc(50% - 148px);
+  width: 291px;
+  height: 574px;
+  font-size: var(--font-size-5xl);
+  font-family: var(--font-marko-one);
+}
+.rose-icon {
+  position: absolute;
+  top: 1683px;
+  left: 110px;
+  width: 312px;
+  height: 116px;
+  object-fit: cover;
+}
+.slideimg2-3-icon {
+  left: 62px;
+  height: 677px;
+  object-fit: cover;
+}
+.intro,
+.silder,
+.slideimg2-3-icon {
+  position: absolute;
+  top: 0;
+  width: 516px;
+}
+.silder {
+  left: 0;
+  box-shadow: 10px 10px 9px rgba(0, 0, 0, 0.7);
+  height: 677px;
+}
+.intro {
+  left: -62px;
+  height: 1799px;
+  font-size: var(--font-size-13xl);
+  font-family: var(--font-montecarlo);
+}
+.elephant-left-1,
+.elephant-right-1 {
+  position: absolute;
+  top: 0;
+  left: 52px;
+  width: 99px;
+  height: 86px;
+  object-fit: cover;
+}
+.elephant-right-1 {
+  left: 320px;
+  width: 97px;
+}
+.wedding-ceremony1 {
+  margin: 0;
+  position: absolute;
+  top: 13px;
+  left: 174px;
+  font-size: var(--font-size-13xl);
+  letter-spacing: 0.06em;
+  line-height: 30px;
+  font-weight: 400;
+  font-family: inherit;
+}
+.before-we-start {
+  margin: 0;
+  position: absolute;
+  top: 117px;
+  left: 63px;
+  letter-spacing: -0.01em;
+  line-height: 40px;
+  font-family: var(--font-merienda-one);
+  color: var(--color-darkgoldenrod-100);
+  display: inline-block;
+  width: 344px;
+  height: 235px;
+}
+.couple-icon,
+.frame-2-icon {
+  position: absolute;
+  top: 0;
+  left: 309px;
+  width: 238px;
+  height: 239px;
+  object-fit: cover;
+}
+.couple-icon {
+  top: 94px;
+  left: 119px;
+  width: 228px;
+  height: 255px;
+}
+.b,
+.september1 {
+  position: absolute;
+  top: 23px;
+  left: 45px;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  display: inline-block;
+  width: 70px;
+  height: 42px;
+}
+.september1 {
+  top: 0;
+  left: 0;
+  width: 233px;
+  height: 47px;
+}
+.date-time-child,
+.september {
+  position: absolute;
+  top: 0;
+  left: 233px;
+  width: 233px;
+  height: 65px;
+}
+.date-time-child {
+  top: 13.5px;
+  left: 272.5px;
+  border-right: 3px solid var(--color-darkgoldenrod-200);
+  box-sizing: border-box;
+  width: 3px;
+  height: 49px;
+}
+.b1 {
+  position: absolute;
+  top: 8px;
+  left: 204px;
+  font-size: 40px;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  display: inline-block;
+  width: 59px;
+  height: 47px;
+}
+.date-time-item {
+  position: absolute;
+  top: 13.5px;
+  left: 191.5px;
+  border-right: 3px solid var(--color-darkgoldenrod-200);
+  box-sizing: border-box;
+  width: 3px;
+  height: 49px;
+}
+.pm {
+  position: absolute;
+  top: 23px;
+  left: 84px;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  display: inline-block;
+  width: 109px;
+  height: 47px;
+}
+.couple-date,
+.date-time,
+.wednesday {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 233px;
+  height: 70px;
+}
+.couple-date,
+.date-time {
+  top: 397px;
+  width: 466px;
+}
+.couple-date {
+  top: 292px;
+  width: 547px;
+  height: 467px;
+  font-family: var(--font-neuton);
+}
+.wedding-ceremony {
+  position: absolute;
+  top: 1819px;
+  left: -38px;
+  width: 547px;
+  height: 759px;
+  font-size: var(--font-size-xl);
+}
+.warm-regards1 {
+  margin: 0;
+  position: absolute;
+  top: 0;
+  left: calc(50% - 151.5px);
+  font-size: inherit;
+  letter-spacing: 0.06em;
+  line-height: 30px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  width: 302px;
+}
+.boy-father-1,
+.boy-mother-icon {
+  position: absolute;
+  top: 0;
+  left: 41px;
+  border-radius: var(--br-42xl);
+  width: 122px;
+  height: 123px;
+  object-fit: cover;
+}
+.boy-mother-icon {
+  left: 271px;
+  height: 122px;
+}
+.father,
+.grandfather,
+.grandmother,
+.mother {
+  margin: 0;
+  position: absolute;
+  top: 127px;
+  left: 60px;
+  font-size: inherit;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  width: 84px;
+  height: 38px;
+}
+.grandfather,
+.grandmother,
+.mother {
+  top: 418px;
+  width: 100px;
+}
+.grandmother,
+.mother {
+  top: 127px;
+  left: 296px;
+  width: 84px;
+}
+.grandmother {
+  top: 419px;
+  left: 274px;
+  width: 114px;
+}
+.groom-father,
+.groom-grandfather,
+.groom-grandmother,
+.groom-mother {
+  position: absolute;
+  top: 162px;
+  left: 17px;
+  font-size: var(--font-size-base);
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  display: inline-block;
+  font-family: var(--font-montserrat);
+  width: 170px;
+  height: 32px;
+}
+.groom-grandfather,
+.groom-grandmother,
+.groom-mother {
+  top: 165px;
+  left: 253px;
+}
+.groom-grandfather,
+.groom-grandmother {
+  top: 469px;
+  left: 0;
+  line-height: 19.5px;
+  width: 204px;
+}
+.groom-grandmother {
+  top: 465px;
+  left: 232px;
+  line-height: 20px;
+  width: 201px;
+}
+.grand-father-icon,
+.grandmother-icon {
+  position: absolute;
+  top: 282px;
+  left: 38px;
+  border-radius: var(--br-42xl-5);
+  width: 123px;
+  height: 123px;
+  object-fit: cover;
+}
+.grandmother-icon {
+  left: 269px;
+  width: 124px;
+}
+.family,
+.warm-regards {
+  position: absolute;
+  width: 433px;
+}
+.family {
+  top: 70px;
+  left: 0;
+  height: 501px;
+  font-size: var(--font-size-xl);
+  color: var(--color-darkgoldenrod-100);
+  font-family: var(--font-white-allies);
+}
+.warm-regards {
+  top: 2618px;
+  left: calc(50% - 216px);
+  height: 571px;
+}
+.golden-moments-frame-1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 336px;
+  height: 539px;
+  object-fit: cover;
+}
+.afternoon-400-pm,
+.reception-party {
+  margin: 0;
+  position: absolute;
+  letter-spacing: -0.01em;
+  display: inline-block;
+  height: 60px;
+}
+.afternoon-400-pm {
+  top: 312px;
+  left: 61px;
+  font-size: inherit;
+  line-height: 50px;
+  font-weight: 700;
+  font-family: inherit;
+  width: 176px;
+}
+.reception-party {
+  top: 278px;
+  left: 0;
+  font-size: var(--font-size-5xl);
+  width: 297px;
+}
+.pm1,
+.reception-party,
+.wedding-function {
+  line-height: 50px;
+  font-weight: 700;
+  font-family: inherit;
+}
+.pm1 {
+  margin: 0;
+  position: absolute;
+  top: 174px;
+  left: 98px;
+  font-size: inherit;
+  letter-spacing: -0.01em;
+  display: inline-block;
+  width: 103px;
+  height: 60px;
+}
+.wedding-function {
+  top: 140px;
+  left: 0;
+  font-size: var(--font-size-5xl);
+  width: 297px;
+}
+.afternoon-400-pm1,
+.mehndi-sangeet,
+.wedding-function {
+  margin: 0;
+  position: absolute;
+  letter-spacing: -0.01em;
+  display: inline-block;
+  height: 60px;
+}
+.afternoon-400-pm1 {
+  top: 30px;
+  left: 61px;
+  font-size: inherit;
+  line-height: 50px;
+  font-weight: 700;
+  font-family: inherit;
+  width: 176px;
+}
+.mehndi-sangeet {
+  top: 0;
+  left: 0;
+  font-size: var(--font-size-5xl);
+  line-height: 40px;
+  font-weight: 400;
+  font-family: var(--font-merienda-one);
+  width: 297px;
+}
+.events,
+.info {
+  position: absolute;
+  top: 100px;
+  left: 19px;
+  width: 297px;
+  height: 372px;
+}
+.events {
+  top: 3246px;
+  left: 27px;
+  width: 336px;
+  height: 539px;
+  font-size: var(--font-size-xl);
+  font-family: var(--font-neuton);
+}
+.countdown-child {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 59px;
+  height: 59px;
+}
+.countdown-inner,
+.countdown-item,
+.ellipse-icon {
+  position: absolute;
+  top: 0;
+  left: 70px;
+  width: 59px;
+  height: 59px;
+}
+.countdown-inner,
+.ellipse-icon {
+  left: 140px;
+}
+.ellipse-icon {
+  left: 210px;
+}
+.b2 {
+  position: absolute;
+  left: 8px;
+}
+.b2,
+.b3,
+.b4 {
+  top: 6px;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+}
+.b3 {
+  position: absolute;
+  left: 78px;
+}
+.b4 {
+  left: 148px;
+}
+.b4,
+.b5,
+.countdown {
+  position: absolute;
+}
+.b5 {
+  top: 6px;
+  left: 218px;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+}
+/* .countdown {
+  top: 75px;
+  left: 20px;
+  width: 269px;
+  height: 59px;
+} */
+.time,
+.time-left-for {
+  position: absolute;
+  width: 325px;
+}
+.time-left-for {
+  margin: 0;
+  top: 0;
+  left: 0;
+  font-size: inherit;
+  letter-spacing: -0.01em;
+  line-height: 30px;
+  font-weight: 700;
+  font-family: var(--font-amita);
+  color: var(--color-darkgoldenrod-200);
+  display: inline-block;
+}
+/* //////////////////////////////////// */
+.countdown-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  margin: 20px;
+}
+
+#countdown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+#countdown span {
+  font-size: 48px;
+  font-weight: bold;
+  padding: 14px 14px;
+  background-color: #BC932A;
+  /* border: 1px solid #8A75FC; */
+  color: #ffffff;
+  border-radius: 50%;
+  margin: 0 px;
+}
+
+#countdown span.colon {
+  background-color: transparent;
+  border: none;
+  padding: 10px;
+}
+
+.countdown-label {
+  font-size: 18px;
+  /* color: #8a75fc; */
+}
+
+.countdown-expired {
+  font-size: 24px;
+  color: red;
+}
+
+@media (max-width: 767px) {
+  .countdown-container {
+    margin-top: 64px;
+    margin-left: 25px;
+    height: 65px;
+  }
+
+  #countdown span {
+    font-size: 22px;
+    font-size: 35px;
+    padding: 9px 14px;
+  }
+
+  .countdown-label {
+    font-size: 14px;
+  }
+
+  .countdown-expired {
+    font-size: 20px;
+  }
+}
+.time {
+  top: 3844px;
+  left: 33px;
+  height: 134px;
+  font-size: var(--font-size-13xl);
+  /* color: var(--color-black); */
+  /* font-family: var(--font-montserrat); */
+}
+.pre-wedding-shoot {
+  margin: 0;
+  position: absolute;
+  top: 0;
+  left: 14px;
+  font-size: inherit;
+  letter-spacing: 0.06em;
+  line-height: 30px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  width: 302px;
+}
+.flower-icon,
+.shoot1-1-icon,
+.slider-show {
+  position: absolute;
+  left: 0;
+  width: 338px;
+  height: 227px;
+}
+.shoot1-1-icon {
+  top: 0;
+  object-fit: cover;
+}
+.flower-icon,
+.slider-show {
+  top: 66px;
+}
+.flower-icon {
+  top: 221px;
+  left: 3px;
+  width: 331.89px;
+  height: 371.16px;
+  object-fit: cover;
+}
+.shoot,
+.venue-child {
+  position: absolute;
+  top: 4037px;
+  left: 32px;
+  width: 338px;
+  height: 592.16px;
+}
+.venue-child {
+  top: 0;
+  left: 0;
+  border-radius: var(--br-5xl);
+  background-color: var(--color-darkgoldenrod-200);
+  width: 322px;
+  height: 366px;
+}
+.image-1-icon {
+  position: absolute;
+  top: 115px;
+  left: 14px;
+  width: 296px;
+  height: 233px;
+  object-fit: cover;
+}
+.lorem-ipsum-dolor2,
+.wedding-venue {
+  margin: 0;
+  position: absolute;
+  display: inline-block;
+}
+.lorem-ipsum-dolor2 {
+  top: 55px;
+  left: 22px;
+  letter-spacing: -0.01em;
+  line-height: 20px;
+  font-weight: 700;
+  width: 300px;
+  height: 52px;
+}
+.wedding-venue {
+  top: 17px;
+  left: 8px;
+  font-size: var(--font-size-17xl);
+  letter-spacing: 0.06em;
+  line-height: 30px;
+  font-weight: 400;
+  font-family: var(--font-aladin);
+  color: #1e1c1c;
+  text-align: center;
+  width: 302px;
+}
+.venue {
+  position: absolute;
+  top: 4593px;
+  left: 40px;
+  width: 322px;
+  height: 366px;
+  text-align: left;
+  font-size: var(--font-size-smi);
+  color: var(--color-gray-100);
+  font-family: var(--font-montserrat);
+}
+.frame-3-icon {
+  position: absolute;
+  top: 37px;
+  left: 45px;
+  width: 238px;
+  height: 239px;
+  object-fit: cover;
+}
+.from1 {
+  margin: 0;
+  position: absolute;
+  top: 0;
+  left: 10px;
+  font-size: inherit;
+  letter-spacing: 0.06em;
+  line-height: 30px;
+  font-weight: 400;
+  font-family: inherit;
+  display: inline-block;
+  width: 302px;
+}
+.boy-father-2 {
+  position: absolute;
+  top: 95px;
+  left: 103px;
+  border-radius: var(--br-42xl);
+  width: 122px;
+  height: 123px;
+  object-fit: cover;
+}
+.father1,
+.grooms-father {
+  position: absolute;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  display: inline-block;
+}
+.father1 {
+  margin: 0;
+  top: 283px;
+  left: 78px;
+  font-size: var(--font-size-13xl);
+  font-weight: 400;
+  font-family: inherit;
+  width: 173px;
+  height: 51px;
+}
+.grooms-father {
+  top: 312px;
+  left: 49px;
+  font-size: 15px;
+  font-family: var(--font-montserrat);
+  width: 225px;
+  height: 43px;
+}
+.buttons-child {
+  position: absolute;
+  top: 54.5px;
+  left: 3.5px;
+  border-radius: var(--br-4xs);
+  background-color: var(--color-darkgoldenrod-200);
+  border: 1px solid var(--color-darkgoldenrod-200);
+  box-sizing: border-box;
+  width: 218px;
+  height: 39px;
+}
+.call {
+  position: absolute;
+  text-decoration: none;
+  color: black;
+  top: 50px;
+  left: 1px;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  display: inline-block;
+  width: 225px;
+  height: 43px;
+}
+
+
+.buttons-item {
+  position: absolute;
+  top: 4.5px;
+  left: 3.5px;
+  border-radius: var(--br-4xs);
+  background-color: var(--color-darkgoldenrod-200);
+  border: 1px solid var(--color-darkgoldenrod-200);
+  box-sizing: border-box;
+  width: 218px;
+  height: 39px;
+}
+.call1 {
+  top: 0;
+  left: 0;
+  text-decoration: none;
+  color: black;
+  letter-spacing: -0.01em;
+  line-height: 50px;
+  display: inline-block;
+  width: 225px;
+  height: 43px;
+}
+.buttons,
+.call1,
+.from {
+  position: absolute;
+}
+.buttons {
+  top: 387px;
+  left: 45px;
+  width: 226px;
+  height: 93px;
+  font-size: var(--font-size-sm);
+  color: var(--color-black);
+  font-family: var(--font-mochiy-pop-one);
+}
+.from {
+  top: 4996px;
+  left: 48px;
+  width: 302px;
+  height: 480px;
+  font-family: var(--font-white-allies);
+}
+.new-golden {
+  position: relative;
+  background-color: var(--color-black);
+  width: 100%;
+  height: 5513px;
+  overflow: hidden;
+  text-align: center;
+  font-size: var(--font-size-17xl);
+  color: var(--color-darkgoldenrod-200);
+  font-family: var(--font-aladin);
+}
+@media screen and (max-width: 420px) {
+  .frame-1-icon {
+    opacity: 1;
+  }
+  .frame-1-icon.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .ganpati-icon,
+  .shri-gajanan-namah {
+    opacity: 0;
+  }
+  .ganpati-icon.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .shri-gajanan-namah.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .ring-icon {
+    opacity: 1;
+  }
+  .ring-icon.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .chaya,
+  .getting-married-with-container,
+  .lorem-ipsum-dolor,
+  .lorem-ipsum-dolor1,
+  .marun {
+    opacity: 0;
+  }
+  .chaya.animate,
+  .marun.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .lorem-ipsum-dolor.animate,
+  .lorem-ipsum-dolor1.animate {
+    animation: 3s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .getting-married-with-container.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .ring-icon1 {
+    opacity: 1;
+  }
+  .ring-icon1.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .before-we-start,
+  .elephant-left-1,
+  .elephant-right-1,
+  .wedding-ceremony1 {
+    opacity: 0;
+  }
+  .elephant-left-1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-left;
+  }
+  @keyframes fade-in-left {
+    0% {
+      transform: translateX(-50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  .elephant-right-1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-right;
+  }
+  @keyframes fade-in-right {
+    0% {
+      transform: translateX(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  .wedding-ceremony1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .before-we-start.animate {
+    animation: 3s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .frame-2-icon {
+    opacity: 1;
+  }
+  .frame-2-icon.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .afternoon-400-pm,
+  .afternoon-400-pm1,
+  .b1,
+  .boy-father-1,
+  .boy-mother-icon,
+  .couple-icon,
+  .father,
+  .grand-father-icon,
+  .grandfather,
+  .grandmother,
+  .grandmother-icon,
+  .groom-father,
+  .groom-grandfather,
+  .groom-grandmother,
+  .groom-mother,
+  .lorem-ipsum-dolor2,
+  .mehndi-sangeet,
+  .mother,
+  .pm1,
+  .pre-wedding-shoot,
+  .reception-party,
+  .september,
+  .time-left-for,
+  .warm-regards1,
+  .wedding-function,
+  .wedding-venue,
+  .wednesday {
+    opacity: 0;
+  }
+  .couple-icon.animate {
+    animation: 3s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .september.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-right;
+  }
+  @keyframes fade-in-right {
+    0% {
+      transform: translateX(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  .b1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .wednesday.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-left;
+  }
+  @keyframes fade-in-left {
+    0% {
+      transform: translateX(-50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  .warm-regards1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .boy-father-1.animate,
+  .boy-mother-icon.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .father.animate,
+  .grandfather.animate,
+  .grandmother.animate,
+  .mother.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .groom-father.animate,
+  .groom-grandfather.animate,
+  .groom-grandmother.animate,
+  .groom-mother.animate {
+    animation: 2s linear 0.5s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .grand-father-icon.animate,
+  .grandmother-icon.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .afternoon-400-pm.animate {
+    animation: 2s linear 0.5s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .reception-party.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .pm1.animate {
+    animation: 2s linear 0.5s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .wedding-function.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .afternoon-400-pm1.animate {
+    animation: 2s linear 0.5s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .mehndi-sangeet.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .pre-wedding-shoot.animate,
+  .time-left-for.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .lorem-ipsum-dolor2.animate {
+    animation: 2s linear 0.5s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .wedding-venue.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in;
+  }
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .frame-3-icon {
+    opacity: 1;
+  }
+  .frame-3-icon.animate {
+    animation: 15s linear 0s infinite normal forwards rotate-center;
+  }
+  @keyframes rotate-center {
+    0% {
+      -webkit-transform: rotate(0);
+      transform: rotate(0);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .father1,
+  .from1,
+  .grooms-father {
+    opacity: 0;
+  }
+  .father1.animate,
+  .from1.animate {
+    animation: 2s linear 0s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .grooms-father.animate {
+    animation: 2s linear 0.5s 1 normal forwards fade-in-bottom;
+  }
+  @keyframes fade-in-bottom {
+    0% {
+      transform: translateY(50px);
+      opacity: 0;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+}

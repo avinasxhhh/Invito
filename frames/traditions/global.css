@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    line-height: normal;
+  }
+
+  :root {
+    /* fonts */
+    --font-merienda-one: "Merienda One";
+    --font-montserrat: Montserrat;
+    --font-neuton: Neuton;
+    --font-aladin: Aladin;
+    --font-amita: Amita;
+    --font-mochiy-pop-one: "Mochiy Pop One";
+  
+    /* font sizes */
+    --font-size-2xs: 11px;
+    --font-size-17xl: 36px;
+    --font-size-xl: 20px;
+    --font-size-13xl: 32px;
+    --font-size-mini: 15px;
+    --font-size-base: 16px;
+    --font-size-sm: 14px;
+  
+    /* Colors */
+    --color-white: #fff;
+    --color-darkgoldenrod-100: #bc923a;
+    --color-darkgoldenrod-200: #bc932a;
+    --color-gray: #fefefe;
+    --color-black: #000;
+  
+    /* border radiuses */
+    --br-4xs: 9px;
+  }
+  

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="initial-scale=1, width=device-width" />
+  <link rel="stylesheet" href="./global.css" />
+  <link rel="stylesheet" href="./index.css" />
+
+  <script src="https://kit.fontawesome.com/6fde86853d.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Proxima Nova:wght@400&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Airstrike Bold:wght@700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Proza Libre:wght@400&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap" />
+
+  <style>
+    .please-view-all {
+      position: relative;
+      display: inline-block;
+      width: 555px;
+      font-size: 30px;
+      text-align: center;
+    }
+
+    .vector-icon {
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      max-width: 100%;
+      overflow: hidden;
+      max-height: 100%;
+    }
+
+    .vector,
+    .vector1,
+    .vector2 {
+      text-decoration: none;
+      position: relative;
+      width: 50px;
+      height: 50px;
+    }
+
+    .vector1,
+    .vector2 {
+      height: 49.99px;
+    }
+
+    .vector2 {
+      width: 30px;
+      height: 54.55px;
+    }
+
+    .icons {
+      width: 285px;
+      height: 64px;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .image-1 {
+      text-decoration: none;
+      position: relative;
+      width: 220px;
+      height: 225px;
+      background-image: url(./public/image-1@3x.png);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: top;
+    }
+
+    .qrcode {
+      display: flex;
+      flex-direction: row;
+      padding: var(--padding-3xs);
+      align-items: flex-start;
+      justify-content: flex-start;
+    }
+
+    .scan-qr-code {
+      position: relative;
+      display: inline-block;
+      width: 584px;
+      font-size: 30px;
+      text-align: center;
+    }
+
+    .qr,
+    .qr-code {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .qr {
+      align-self: stretch;
+      padding: 12px 0 0;
+      gap: 52px;
+    }
+
+    .qr-code {
+      position: relative;
+      background-color: var(--color-white);
+      width: 100%;
+      overflow: hidden;
+      padding: 70px 384px;
+      box-sizing: border-box;
+      text-align: left;
+      font-size: var(--font-size-21xl);
+      color: var(--color-black);
+      font-family: var(--font-proxima-nova);
+    }
+  </style>
+</head>
+
+<body>
+  <section class="qr-code">
+    <div class="qr">
+      <span class="please-view-all">Please View all Cars in Moblie </span>
+      <!-- <div class="icons">
+        <a class="vector">
+          <img class="vector-icon" alt="" src="./public/whatsapp.svg" />
+        </a>
+        <a class="vector1">
+          <img class="vector-icon" alt="" src="./public/insta.svg" />
+        </a>
+        <a class="vector2">
+          <img class="vector-icon" alt="" src="./public/facebook.svg" />
+        </a>
+      </div> -->
+      <div class="qrcode">
+        <a class="image-1"><img class="image-1" alt="" src="./images/Muslim_wedding.jpeg" /> </a>
+      </div>
+      <span class="scan-qr-code">Scan QR Code In Your Moblie</span>
+    </div>
+  </section>
+  <script>
+    // Function to redirect to mobile page if screen width is less than 768px
+    function redirectToMobile() {
+      if (window.innerWidth < 425) {
+        window.location.href = "index.html";
+      }
+    }
+
+    // Call the function on page load and when the window is resized
+    window.addEventListener("load", redirectToMobile);
+    window.addEventListener("resize", redirectToMobile);
+  </script>
+</body>
+
+</html>

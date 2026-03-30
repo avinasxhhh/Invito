@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+@font-face {
+  font-family: whiteallies;
+  src: url(./White-allies.ttf);
+}
+
+:root {
+  /* fonts */
+  --font-white-allies: "whiteallies";
+  --font-proza-libre: "Proza Libre";
+  --font-mochiy-pop-one: "Mochiy Pop One";
+  --font-montserrat: Montserrat;
+  --font-aladin: Aladin;
+  --font-amita: Amita;
+  --font-merienda-one: "Merienda One";
+  --font-marko-one: "Marko One";
+  --font-yatra-one: "Yatra One";
+  --font-oleo-script: "Oleo Script";
+  --font-merienda: Merienda;
+  --font-neuton: Neuton;
+  --font-mrs-saint-delafield: "Mrs Saint Delafield";
+  --font-moon-dance: "Moon Dance";
+  --font-vujahday-script: "Vujahday Script";
+  --font-montecarlo: MonteCarlo;
+
+  /* font sizes */
+  --font-size-17xl: 36px;
+  --font-size-mini: 15px;
+  --font-size-sm: 14px;
+  --font-size-smi: 13px;
+  --font-size-13xl: 32px;
+  --font-size-xl: 20px;
+  --font-size-base: 16px;
+  --font-size-5xl: 24px;
+  --font-size-2xs: 11px;
+  --font-size-29xl: 48px;
+  --font-size-21xl: 40px;
+
+  /* Colors */
+  --color-gray-100: #fefefe;
+  --color-gray-200: #070707;
+  --color-indianred: #eb5c5c;
+  --color-black: #000;
+  --color-white: #fff;
+  --color-darkgoldenrod-100: #bc923a;
+  --color-darkgoldenrod-200: #bc932a;
+
+  /* border radiuses */
+  --br-90xl: 109px;
+  --br-4xs: 9px;
+  --br-sm: 14px;
+  --br-6xl: 25px;
+  --br-127xl-5: 146.5px;
+  --br-521xl: 540px;
+  --br-72xl: 91px;
+  --br-57xl-5: 76.5px;
+  --br-42xl: 61px;
+  --br-5xl: 24px;
+  --br-42xl-5: 61.5px;
+}
